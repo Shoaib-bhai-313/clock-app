@@ -98,3 +98,24 @@
   box-shadow: 0 0 18px #111010;
   z-index: 5;
 }
+
+/* MOBILE FIX */
+.clock {
+  width: min(92vw, 400px) !important;
+  height: min(92vw, 400px) !important;
+  max-width: 92vw;
+  max-height: 92vw;
+}
+
+@media (max-width: 600px) {
+  .clock {
+    width: 90vw !important;
+    height: 90vw !important;
+  }
+  .clock-number {
+    font-size: 38px !important;
+  }
+  .brand-name {
+    font-size: 18px !important;
+  }
+}
